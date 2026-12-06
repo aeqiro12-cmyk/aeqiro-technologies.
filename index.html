@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050b18">
+  <meta name="description" content="AEQIRO Technologies — Imagine, Innovate, Inspire. Building intelligent digital products and technology solutions.">
+  <title>AEQIRO Technologies | Imagine • Innovate • Inspire</title>
+  <link rel="icon" type="image/svg+xml" href="assets/aeqiro-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#050b18;--panel:#0b1427;--panel2:#101d35;--cyan:#55dcff;--violet:#9c7bff;--text:#f3f7ff;--muted:#9aabc4;--line:rgba(145,177,220,.16);--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:"DM Sans",sans-serif;background:radial-gradient(ellipse at 80% 0%,rgba(74,111,220,.14),transparent 36%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(5,11,24,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.09em}
+    .brand img{width:42px;height:42px}
+    .brand small{display:block;font:500 9px "DM Sans",sans-serif;letter-spacing:.24em;color:var(--muted);margin-top:-3px}
+    .links{display:flex;align-items:center;gap:27px;color:#c3cee0;font-size:13px}
+    .links a:hover{color:var(--cyan)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid rgba(85,220,255,.48);border-radius:9px;padding:11px 17px;font-weight:700;font-size:13px;transition:.2s}
+    .nav-cta,.btn.primary{background:linear-gradient(110deg,#37c9ee,#8a77ff);color:#06101f;border:0}
+    .btn:hover,.nav-cta:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(70,180,255,.17)}
+    .menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:8px;padding:8px 11px;font-size:20px}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:50px;padding:90px 0 100px}
+    .eyebrow{color:var(--cyan);font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12}
+    h1{font-size:clamp(44px,6vw,76px);letter-spacing:-.055em;margin:20px 0}
+    h1 span{background:linear-gradient(100deg,#eafaff 10%,#65dcff 52%,#a88cff 100%);background-clip:text;-webkit-background-clip:text;color:transparent}
+    .lead{font-size:17px;color:var(--muted);max-width:590px}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+    .btn.secondary{color:#e7f4ff;background:rgba(255,255,255,.025);border-color:var(--line)}
+    .hero-note{margin-top:27px;color:#7185a4;font-size:11px}
+    .visual{position:relative;display:grid;place-items:center;min-height:400px}
+    .orb{width:min(370px,75vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 50% 48%,rgba(85,220,255,.18),rgba(117,100,255,.08) 38%,transparent 68%);border:1px solid rgba(85,220,255,.25);box-shadow:0 0 90px rgba(56,164,255,.12),inset 0 0 70px rgba(117,100,255,.1)}
+    .orb:before,.orb:after{content:"";position:absolute;inset:9%;border:1px solid rgba(85,220,255,.3);border-radius:50%;transform:rotate(-28deg) scaleY(.42)}
+    .orb:after{transform:rotate(58deg) scaleY(.42);border-color:rgba(160,130,255,.4)}
+    .orb img{width:47%;filter:drop-shadow(0 0 24px rgba(85,220,255,.5));z-index:1}
+    .orbit-dot{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--cyan);box-shadow:0 0 18px var(--cyan);top:19%;right:18%}
+    .statline{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px;max-width:600px}
+    .stat{border-left:2px solid var(--cyan);padding-left:13px}
+    .stat strong{display:block;font:600 18px "Space Grotesk";color:#fff}
+    .stat span{font-size:11px;color:var(--muted)}
+    section{padding:88px 0;border-top:1px solid var(--line)}
+    .section-head{max-width:700px;margin-bottom:36px}
+    .section-head h2{font-size:clamp(30px,4vw,46px);margin:13px 0}
+    .section-head p{color:var(--muted)}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:linear-gradient(145deg,rgba(17,31,56,.92),rgba(8,17,34,.92));border:1px solid var(--line);border-radius:16px;padding:25px;min-height:205px}
+    .icon{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;background:rgba(85,220,255,.09);border:1px solid rgba(85,220,255,.2);color:var(--cyan);font-size:20px;margin-bottom:20px}
+    .card h3{font-size:19px;margin-bottom:10px}
+    .card p{font-size:13px;color:var(--muted)}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .feature-panel{background:linear-gradient(135deg,#101f3b,#0a1327);border:1px solid var(--line);border-radius:20px;padding:30px}
+    .product-tag{display:inline-block;color:var(--cyan);font-size:10px;letter-spacing:.2em;font-weight:700;margin-bottom:15px}
+    .feature-panel h3{font-size:30px;margin-bottom:12px}
+    .feature-panel p{color:var(--muted);font-size:14px;margin-bottom:22px}
+    .bullets{list-style:none;display:grid;gap:12px;color:#d5e0f1;font-size:13px}
+    .bullets li:before{content:"✦";color:var(--cyan);margin-right:10px}
+    .pillrow{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+    .pill{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:99px;padding:7px 12px;font-size:11px;color:#b9c9df}
+    .roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .phase{border-top:2px solid var(--cyan);padding:18px 16px;background:rgba(13,26,48,.7);border-radius:0 0 12px 12px}
+    .phase small{color:var(--cyan);font-size:10px;letter-spacing:.15em;font-weight:700}
+    .phase h3{font-size:17px;margin:10px 0}
+    .phase p{font-size:12px;color:var(--muted)}
+    .contact{background:linear-gradient(120deg,rgba(45,171,218,.12),rgba(132,100,255,.12));border:1px solid var(--line);border-radius:20px;padding:38px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .contact h2{font-size:clamp(26px,4vw,40px);margin:10px 0}
+    .contact p{color:var(--muted);font-size:13px}
+    footer{padding:30px 0 42px;color:#71819b;font-size:11px}
+    .foot{display:flex;justify-content:space-between;gap:20px;align-items:center;border-top:1px solid var(--line);padding-top:24px}
+    .foot strong{color:#cbd8eb;letter-spacing:.12em}
+    @media(max-width:820px){.links{display:none;position:absolute;top:76px;left:0;right:0;padding:22px;background:#081225;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding:70px 0 75px;gap:15px}.visual{min-height:300px}.orb{width:280px}.grid3{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 30px))}nav{height:68px}.links{top:68px}.brand img{width:36px;height:36px}.hero{min-height:auto;padding:62px 0}.lead{font-size:15px}.statline{gap:8px}.stat strong{font-size:15px}.stat span{font-size:10px}.visual{min-height:270px}.orb{width:245px}section{padding:65px 0}.grid3,.roadmap{grid-template-columns:1fr}.card{min-height:0}.contact{padding:26px}.foot{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home"><img src="assets/aeqiro-mark.svg" alt="AEQIRO mark"><span>AEQIRO<small>TECHNOLOGIES</small></span></a>
+      <div class="links" id="navLinks">
+        <a href="#about">About</a><a href="#focus">What We Do</a><a href="#products">Products</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="#products">Explore Products ↗</a>
+      <button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" id="home">
+    <section class="hero" style="border:0">
+      <div>
+        <div class="eyebrow">A technology company built for what's next</div>
+        <h1>Imagine beyond.<br><span>Build what matters.</span></h1>
+        <p class="lead">AEQIRO Technologies is a proposed innovation company focused on exploring intelligent digital products, useful software and technology experiences for a connected world.</p>
+        <div class="actions">
+          <a class="btn primary" href="#about">Discover AEQIRO <span>↗</span></a>
+          <a class="btn secondary" href="#products">Explore our work</a>
+        </div>
+        <div class="statline">
+          <div class="stat"><strong>Think</strong><span>Explore bold ideas</span></div>
+          <div class="stat"><strong>Create</strong><span>Build useful products</span></div>
+          <div class="stat"><strong>Improve</strong><span>Keep moving forward</span></div>
+        </div>
+        <p class="hero-note">IMAGINE&nbsp; • &nbsp;INNOVATE&nbsp; • &nbsp;INSPIRE</p>
+      </div>
+      <div class="visual" aria-label="AEQIRO abstract technology emblem">
+        <div class="orb"><span class="orbit-dot"></span><img src="assets/aeqiro-mark.svg" alt=""></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="section-head">
+        <div class="eyebrow">01 / About us</div>
+        <h2>Technology with purpose.</h2>
+        <p>Our goal is to turn thoughtful ideas into digital experiences that are useful, accessible and dependable. We see AEQIRO as a home for products across artificial intelligence, software and emerging technology.</p>
+      </div>
+      <div class="grid3">
+        <article class="card"><div class="icon">◎</div><h3>Our Vision</h3><p>To grow into a globally recognized technology company known for meaningful innovation and user-focused products.</p></article>
+        <article class="card"><div class="icon">✦</div><h3>Our Mission</h3><p>Explore ideas, build practical digital solutions and continuously improve the way people interact with technology.</p></article>
+        <article class="card"><div class="icon">◇</div><h3>Our Values</h3><p>Curiosity, creativity, responsibility, reliability and a commitment to learning through every project.</p></article>
+      </div>
+    </section>
+
+    <section id="focus">
+      <div class="section-head">
+        <div class="eyebrow">02 / What we do</div>
+        <h2>One vision. Many possibilities.</h2>
+        <p>AEQIRO is intended as an all-in-one innovation company, with room to develop products and services across multiple technology areas.</p>
+      </div>
+      <div class="grid3">
+        <article class="card"><div class="icon">✧</div><h3>Artificial Intelligence</h3><p>AI assistants, intelligent interfaces and tools designed to help people work with information.</p></article>
+        <article class="card"><div class="icon">⌘</div><h3>Software & Web</h3><p>Modern websites, web applications and digital platforms with thoughtful user experiences.</p></article>
+        <article class="card"><div class="icon">▣</div><h3>Digital Products</h3><p>Useful applications and connected experiences, developed with reliability and accessibility in mind.</p></article>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-head">
+        <div class="eyebrow">03 / Products & projects</div>
+        <h2>Ideas moving into reality.</h2>
+        <p>Our product portfolio will grow over time. The project below is an existing product initiative and retains its current name.</p>
+      </div>
+      <div class="split">
+        <div>
+          <div class="eyebrow">Existing product initiative</div>
+          <h2 style="font-size:clamp(32px,4vw,48px);margin:14px 0">Meet SENTRA AI.</h2>
+          <p style="color:var(--muted);max-width:520px">SENTRA AI is an AI assistant project developed before the proposed AEQIRO Technologies identity. It remains a separate product name; this company website does not change the existing app or its branding.</p>
+          <div class="pillrow"><span class="pill">AI assistant</span><span class="pill">Digital product</span><span class="pill">In development</span></div>
+          <div class="actions"><a class="btn primary" href="https://sentraai-poi1.netlify.app/" target="_blank" rel="noopener">Open SENTRA AI ↗</a></div>
+        </div>
+        <div class="feature-panel">
+          <span class="product-tag">PRODUCT SPOTLIGHT / 01</span>
+          <h3>SENTRA AI</h3>
+          <p>An AI assistant initiative with a focus on useful conversations and an evolving set of intelligent features.</p>
+          <ul class="bullets"><li>Conversational AI experience</li><li>Chat history and conversation management planned</li><li>Voice and image capabilities under development</li><li>Ongoing focus on mobile experience and security</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <div class="section-head">
+        <div class="eyebrow">04 / Our direction</div>
+        <h2>Build steadily. Grow responsibly.</h2>
+        <p>A practical roadmap for developing the company and its products step by step.</p>
+      </div>
+      <div class="roadmap">
+        <div class="phase"><small>PHASE 01</small><h3>Establish</h3><p>Define the brand, principles, product direction and core online presence.</p></div>
+        <div class="phase"><small>PHASE 02</small><h3>Develop</h3><p>Improve existing projects and build dependable foundations.</p></div>
+        <div class="phase"><small>PHASE 03</small><h3>Expand</h3><p>Explore new product ideas, partnerships and useful services.</p></div>
+        <div class="phase"><small>PHASE 04</small><h3>Scale</h3><p>Strengthen quality, security and reach as the company grows.</p></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <div><div class="eyebrow">05 / Get in touch</div><h2>Let's build what's next.</h2><p>Have an idea, question or collaboration proposal? Connect with AEQIRO Technologies.</p></div>
+        <a class="btn primary" href="mailto:aeqiro.12@gmail.com">Contact us ↗</a>
+      </div>
+      <p style="font-size:11px;color:#7185a4;margin-top:14px">Email: <a href="mailto:aeqiro.12@gmail.com">aeqiro.12@gmail.com</a></p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><strong>AEQIRO TECHNOLOGIES</strong><div>IMAGINE • INNOVATE • INSPIRE</div></div>
+    <div>© 2026 AEQIRO Technologies. All rights reserved.</div>
+    <div>Proposed brand identity — subject to name and trademark clearance.</div>
+  </div>
+</footer>
+<script>
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+  });
+  navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+</body>
+</html>
